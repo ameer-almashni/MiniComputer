@@ -1,0 +1,9 @@
+# Test 1 - successful execution (the example from the project description)
+NAME Calculator
+MEMORY 128
+LOAD 10
+ADD 20
+SUB 5
+STORE 100
+PRINT
+HALT

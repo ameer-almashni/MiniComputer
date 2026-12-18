@@ -1,0 +1,12 @@
+# Test 2 - memory operations: STORE / LOADM / MUL / DIV
+NAME MemoryOps
+MEMORY 64
+LOAD 6
+MUL 7
+STORE 20
+LOAD 100
+DIV 4
+PRINT
+LOADM 20
+PRINT
+HALT

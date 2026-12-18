@@ -1,0 +1,6 @@
+# Extra error test - STORE to an invalid address
+NAME BadAddress
+MEMORY 16
+LOAD 5
+STORE 500
+HALT

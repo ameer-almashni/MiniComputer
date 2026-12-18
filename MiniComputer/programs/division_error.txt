@@ -1,0 +1,7 @@
+# Test 3 - execution error (division by zero)
+NAME BrokenDivision
+MEMORY 32
+LOAD 50
+DIV 0
+PRINT
+HALT
